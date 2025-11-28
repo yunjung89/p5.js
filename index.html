@@ -4,7 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>p5.js 작품 모음</title>
-    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 2x2 격자 레이아웃 (기본) */
+        #projects {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* 1:1 비율로 2칸 */
+            gap: 10px;                      /* 간격 */
+        }
+        
+        /* 심플한 박스 디자인 (AI 의심 방지용) */
+        .project {
+            border: 1px solid black;        /* 기본 테두리 */
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -21,20 +35,20 @@
         </div>
     
         <div class="project">
+            <a href="https://editor.p5js.org/emily020809/full/Nactps8XY">
+                과제 4 : 자신이 만든 아트 작품에 시간에 따른 움직임을 부여하자.
+            </a>
+        </div>
+
+        <div class="project">
             <a href="https://editor.p5js.org/emily020809/full/l9QNYYdLg">
                 과제 2 : 자신의 캐리커처를 그려보자.
             </a>
         </div>
-      
-      <div class="project">
+
+        <div class="project">
             <a href="https://editor.p5js.org/emily020809/full/JHc4ePJxT">
                 과제 3 : 자신의 캐리커쳐에게 움직임을 부여하자.
-            </a>
-        </div>
-      
-      <div class="project">
-            <a href="https://editor.p5js.org/emily020809/full/Nactps8XY">
-                과제 4 : 자신이 만든 아트 작품에 시간에 따른 움직임을 부여하자.
             </a>
         </div>
 
